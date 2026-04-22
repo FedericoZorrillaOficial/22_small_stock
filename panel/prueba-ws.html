@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Prueba Share Facebook</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <!-- Open Graph (para que Facebook muestre imagen + texto) -->
+  <meta property="og:title" content="Prueba de compartir en Facebook">
+  <meta property="og:description" content="Esto es una prueba de compartir solo con frontend">
+  <meta property="og:image" content="https://ogp.me/logo.png">
+  <meta property="og:url" content="https://ogp.me/">
+  <meta property="og:type" content="website">
+</head>
+<body>
+
+  <h1>Compartir en Facebook (Prueba)</h1>
+
+  <button onclick="shareWhatsApp()">Compartir</button>
+
+  <script>
+    
+function shareWhatsApp() {
+  const texto = encodeURIComponent(
+    "🔥 Nuevo producto disponible\n" +
+    "👉 https://federicozorrillaoficial.com"
+  );
+
+  window.open(`https://wa.me/?text=${texto}`, "_blank");
+}
+    
+  </script>
+  
+
+</body>
+</html>
